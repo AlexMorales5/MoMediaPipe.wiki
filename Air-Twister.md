@@ -1,0 +1,1 @@
+All 4 squares must be transparent in order to get a point(in dev)
